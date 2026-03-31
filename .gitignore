@@ -1,0 +1,36 @@
+# Python cache
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments
+.venv/
+venv/
+env/
+ENV/
+
+# Build artifacts
+build/
+dist/
+*.spec.bak
+
+# PyInstaller / packaging cache
+*.manifest
+*.pkg
+
+# Local runtime data
+app-data/
+*.log
+
+# Generated documents
+smoke-*.docx
+
+# Pandoc temporary installers
+pandoc-*-windows-*.msi
+pandoc-*-windows-*.zip
+vendor/pandoc/
+
+# OS / editor files
+.DS_Store
+Thumbs.db
+desktop.ini
